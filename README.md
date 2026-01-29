@@ -1,3 +1,14 @@
+# Modifications of the original OpenChemIE project for ChemLitX
+
+> - This project is a modification of the original project [OpenChemIE](https://https://github.com/CrystalEye42/OpenChemIE)
+> - You can find setup instructions [here](./README-SETUP.md)
+
+The following sections are from the original README of OpenChemIE.
+
+---
+
+
+
 # OpenChemIE
 Authors: Yujie Qian, Alex Wang, Vincent Fan, Amber Wang, Regina Barzilay *(MIT CSAIL)*
 
