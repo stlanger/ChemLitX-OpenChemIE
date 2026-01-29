@@ -1,0 +1,826 @@
+[
+    {
+        "molecules": [
+            {
+                "text": "View Article Online / Journal Homepage / Table of Contents for this issue.",
+                "labels": []
+            },
+            {
+                "text": "COMMUNICATION.",
+                "labels": []
+            },
+            {
+                "text": "www. | ChemComm.",
+                "labels": []
+            },
+            {
+                "text": "Direct and e\ufb03cient N-heterocyclic carbene-catalyzed hydroxymethylation of aldehydeswz Nadine Kuhl and Frank Glorius*.",
+                "labels": [
+                    [
+                        "FAMILY",
+                        [
+                            19,
+                            41
+                        ]
+                    ],
+                    [
+                        "SYSTEMATIC",
+                        [
+                            74,
+                            82
+                        ]
+                    ]
+                ]
+            },
+            {
+                "text": "Published on 01 November 2010. Downloaded on 11/3/2025 2:37:37 PM.",
+                "labels": []
+            },
+            {
+                "text": "Received 7th July 2010, Accepted 13th September 2010 DOI: 10.1039/c0cc02416c The N-heterocyclic carbene-catalyzed coupling of several aldehydes with paraformaldehyde is reported, directly providing the corresponding valuable hydroxymethyl ketones. Results of \ufb01rst mechanistic experiments for this remarkably selective transformation are also provided. The hydroxymethyl ketone moiety is an important motif of synthetic precursors and biologically active compounds. Consequently, many methods for its preparation have been reported. However, most of these methods are rather simple hydrolyses2 or oxidations3 and do not form any new C\u2013C bonds. An attractive alternative strategy is based on the N-heterocyclic carbene (NHC)4 catalyzed umpolung of aldehydes by the formation of the Breslow-intermediate and the addition of this nucleophilic species to electrophiles as found in the well-known Benzoin condensation5,6 and related reactions. In these transformations, many selectivity issues arise and the recent interest into and progress in the \ufb01eld of NHCs has allowed the development of new, e\ufb03cient and highly selective processes. In this respect, the NHC-catalyzed addition of aldehydes to formaldehyde seems to be straightforward and an e\ufb03cient route for the formation of hydroxymethyl ketones. Thus, it comes as a surprise that this strategy has only rarely been applied. In these remarkable pioneering reports by Inoue et al. using an NHC-organocatalyst and Demir et al. and Mu\u0308ller et al. employing an enzyme as the catalyst, the validity of this approach was impressively shown. However, all of these reports have signi\ufb01cant drawbacks, including low isolated yields (ranging from 6\u201317% for the work of Inoue et al. or high dilution (o0.02 M10a), a large excess of formaldehyde (e. 32 eq. or long reaction time (e. 4 days10a). An improved preparative method that builds up hydroxymethyl ketones from readily available aldehydes and formaldehyde, increasing the complexity of the carbon skeleton, would be highly desirable. Herein, we report the NHCcatalyzed direct coupling of aldehydes with formaldehyde resulting in hydroxymethyl ketones in good isolated yields. We commenced our investigation with the hydroxymethylation of benzaldehyde, employing paraformaldehyde (Table 1) as the CH2O source. Since in many recent studies the Organisch-Chemisches Institut der Westfa\u0308lischen Wilhelms-Universita\u0308t Mu\u0308nster, Corrensstra\u00dfe 40, 48149 Mu\u0308nster, Germany. E-mail: glorius@uni-muenster. Fax: +49 251 8333202; Tel: +49 251 8333248 w This article is part of the \u2018Emerging Investigators\u2019 themed issue for ChemComm. z Electronic supplementary information (ESI) available: Experimental procedures and characterization data. See DOI: 10.1039/c0cc02416c.",
+                "labels": [
+                    [
+                        "FAMILY",
+                        [
+                            81,
+                            103
+                        ]
+                    ],
+                    [
+                        "FAMILY",
+                        [
+                            134,
+                            143
+                        ]
+                    ],
+                    [
+                        "TRIVIAL",
+                        [
+                            149,
+                            165
+                        ]
+                    ],
+                    [
+                        "FAMILY",
+                        [
+                            225,
+                            246
+                        ]
+                    ],
+                    [
+                        "SYSTEMATIC",
+                        [
+                            356,
+                            376
+                        ]
+                    ],
+                    [
+                        "FORMULA",
+                        [
+                            632,
+                            635
+                        ]
+                    ],
+                    [
+                        "FAMILY",
+                        [
+                            694,
+                            716
+                        ]
+                    ],
+                    [
+                        "FORMULA",
+                        [
+                            718,
+                            719
+                        ]
+                    ],
+                    [
+                        "FAMILY",
+                        [
+                            746,
+                            755
+                        ]
+                    ],
+                    [
+                        "ABBREVIATION",
+                        [
+                            1051,
+                            1055
+                        ]
+                    ],
+                    [
+                        "ABBREVIATION",
+                        [
+                            1153,
+                            1156
+                        ]
+                    ],
+                    [
+                        "FAMILY",
+                        [
+                            1179,
+                            1188
+                        ]
+                    ],
+                    [
+                        "SYSTEMATIC",
+                        [
+                            1192,
+                            1204
+                        ]
+                    ],
+                    [
+                        "FAMILY",
+                        [
+                            1275,
+                            1296
+                        ]
+                    ],
+                    [
+                        "FORMULA",
+                        [
+                            1440,
+                            1441
+                        ]
+                    ],
+                    [
+                        "SYSTEMATIC",
+                        [
+                            1771,
+                            1783
+                        ]
+                    ],
+                    [
+                        "FAMILY",
+                        [
+                            1879,
+                            1900
+                        ]
+                    ],
+                    [
+                        "FAMILY",
+                        [
+                            1924,
+                            1933
+                        ]
+                    ],
+                    [
+                        "SYSTEMATIC",
+                        [
+                            1938,
+                            1950
+                        ]
+                    ],
+                    [
+                        "SYSTEMATIC",
+                        [
+                            1985,
+                            1991
+                        ]
+                    ],
+                    [
+                        "FAMILY",
+                        [
+                            2083,
+                            2092
+                        ]
+                    ],
+                    [
+                        "SYSTEMATIC",
+                        [
+                            2098,
+                            2110
+                        ]
+                    ],
+                    [
+                        "FAMILY",
+                        [
+                            2124,
+                            2145
+                        ]
+                    ],
+                    [
+                        "SYSTEMATIC",
+                        [
+                            2233,
+                            2245
+                        ]
+                    ],
+                    [
+                        "TRIVIAL",
+                        [
+                            2257,
+                            2273
+                        ]
+                    ]
+                ]
+            },
+            {
+                "text": "This journal is c The Royal Society of Chemistry 2011.",
+                "labels": []
+            },
+            {
+                "text": "Table 1 Initial optimization study for the hydroxymethylation of benzaldehydea.",
+                "labels": [
+                    [
+                        "SYSTEMATIC",
+                        [
+                            65,
+                            78
+                        ]
+                    ]
+                ]
+            },
+            {
+                "text": "Entry.",
+                "labels": []
+            },
+            {
+                "text": "NHC\u0002HX.",
+                "labels": []
+            },
+            {
+                "text": "Base.",
+                "labels": []
+            },
+            {
+                "text": "Solvent.",
+                "labels": []
+            },
+            {
+                "text": "Yielda (%).",
+                "labels": []
+            },
+            {
+                "text": "1b 2b 3b 4b 5b 6b 7c 8c 9c 10c 11c 12c.",
+                "labels": []
+            },
+            {
+                "text": "1 2 3 4 5 6 6 6 6 6 6 6.",
+                "labels": []
+            },
+            {
+                "text": "NEt3 NEt3 NEt3 NEt3 NEt3 NEt3 NEt3 N(iPr)2Et DBU N(iPr)2Et N(iPr)2Et N(iPr)2Et.",
+                "labels": []
+            },
+            {
+                "text": "THF THF THF THF THF THF THF THF THF t AmylOH DMF Toluene.",
+                "labels": []
+            },
+            {
+                "text": "0 0 9 15 26 66 53 74 53 66 68 57.",
+                "labels": []
+            },
+            {
+                "text": "Yield determined by 1H NMR (mesitylene as internal standard). 2 eq. (CH2O)n, CPhCHO = 0.5 mol L\u00031. c 1 eq. (CH2O)n, CPhCHO = 0.5 mol L\u00031. a.",
+                "labels": [
+                    [
+                        "FORMULA",
+                        [
+                            20,
+                            22
+                        ]
+                    ],
+                    [
+                        "TRIVIAL",
+                        [
+                            28,
+                            38
+                        ]
+                    ],
+                    [
+                        "FORMULA",
+                        [
+                            68,
+                            75
+                        ]
+                    ],
+                    [
+                        "FORMULA",
+                        [
+                            107,
+                            114
+                        ]
+                    ]
+                ]
+            },
+            {
+                "text": "b.",
+                "labels": []
+            },
+            {
+                "text": "choice of NHC has been crucial,5 we started o\ufb00 by screening di\ufb00erent classes of NHC-organocatalysts (entries 1\u20136). Whereas imidazolylidenes and benzimidazolylidenes failed completely (entries 1 and 2), thiazolylidenes derived from 3 and 49 resulted in the formation of small amounts of product (entries 3 and 4). This could be somewhat improved by the use of the thiazolylidene derived from 5, commonly applied in NHC-organocatalysis5 (entry 5). Interestingly, however, the major improvement came with employing the NHC derived from 6 (entry 6), which was designed by us for dual organo-/ metal-catalysis. Further optimization of base and solvent proved N(iPr)2Et in THF to be the best combination (entry 8), providing the hydroxymethylated product in 74% yield (based on 1H NMR). After additional optimization,12 we investigated the scope of this potentially useful hydroxymethylation reaction, employing 3 eq. of paraformaldehyde (Table 2). Several di\ufb00erent classes Chem. Commun. 2011, 47, 573\u2013575.",
+                "labels": [
+                    [
+                        "ABBREVIATION",
+                        [
+                            10,
+                            13
+                        ]
+                    ],
+                    [
+                        "ABBREVIATION",
+                        [
+                            80,
+                            83
+                        ]
+                    ],
+                    [
+                        "FAMILY",
+                        [
+                            123,
+                            139
+                        ]
+                    ],
+                    [
+                        "FAMILY",
+                        [
+                            144,
+                            164
+                        ]
+                    ],
+                    [
+                        "FAMILY",
+                        [
+                            202,
+                            217
+                        ]
+                    ],
+                    [
+                        "SYSTEMATIC",
+                        [
+                            363,
+                            377
+                        ]
+                    ],
+                    [
+                        "ABBREVIATION",
+                        [
+                            414,
+                            417
+                        ]
+                    ],
+                    [
+                        "ABBREVIATION",
+                        [
+                            516,
+                            519
+                        ]
+                    ],
+                    [
+                        "FORMULA",
+                        [
+                            654,
+                            663
+                        ]
+                    ],
+                    [
+                        "FORMULA",
+                        [
+                            667,
+                            670
+                        ]
+                    ],
+                    [
+                        "FORMULA",
+                        [
+                            772,
+                            774
+                        ]
+                    ],
+                    [
+                        "TRIVIAL",
+                        [
+                            915,
+                            931
+                        ]
+                    ]
+                ]
+            },
+            {
+                "text": "573.",
+                "labels": []
+            }
+        ],
+        "page": 1
+    },
+    {
+        "molecules": [
+            {
+                "text": "View Article Online.",
+                "labels": []
+            },
+            {
+                "text": "Published on 01 November 2010. Downloaded on 11/3/2025 2:37:37 PM.",
+                "labels": []
+            },
+            {
+                "text": "Table 2 Hydroxymethylation of di\ufb00erent classes of aldehydes: investigation of substrate scope.",
+                "labels": [
+                    [
+                        "FAMILY",
+                        [
+                            50,
+                            59
+                        ]
+                    ]
+                ]
+            },
+            {
+                "text": "Entry Product.",
+                "labels": []
+            },
+            {
+                "text": "Yielda (%) Entry Product.",
+                "labels": []
+            },
+            {
+                "text": "Yielda (%).",
+                "labels": []
+            },
+            {
+                "text": "1.",
+                "labels": []
+            },
+            {
+                "text": "70b,c.",
+                "labels": []
+            },
+            {
+                "text": "8.",
+                "labels": []
+            },
+            {
+                "text": "77e.",
+                "labels": []
+            },
+            {
+                "text": "2.",
+                "labels": []
+            },
+            {
+                "text": "77d.",
+                "labels": []
+            },
+            {
+                "text": "9.",
+                "labels": []
+            },
+            {
+                "text": "33.",
+                "labels": []
+            },
+            {
+                "text": "3.",
+                "labels": []
+            },
+            {
+                "text": "74.",
+                "labels": []
+            },
+            {
+                "text": "10.",
+                "labels": []
+            },
+            {
+                "text": "50.",
+                "labels": []
+            },
+            {
+                "text": "4.",
+                "labels": []
+            },
+            {
+                "text": "86.",
+                "labels": []
+            },
+            {
+                "text": "11.",
+                "labels": []
+            },
+            {
+                "text": "57.",
+                "labels": []
+            },
+            {
+                "text": "5.",
+                "labels": []
+            },
+            {
+                "text": "60.",
+                "labels": []
+            },
+            {
+                "text": "12.",
+                "labels": []
+            },
+            {
+                "text": "64f.",
+                "labels": []
+            },
+            {
+                "text": "6.",
+                "labels": []
+            },
+            {
+                "text": "32.",
+                "labels": []
+            },
+            {
+                "text": "13.",
+                "labels": []
+            },
+            {
+                "text": "57e.",
+                "labels": []
+            },
+            {
+                "text": "7.",
+                "labels": []
+            },
+            {
+                "text": "85c.",
+                "labels": []
+            },
+            {
+                "text": "14.",
+                "labels": []
+            },
+            {
+                "text": "29.",
+                "labels": []
+            },
+            {
+                "text": "a.",
+                "labels": []
+            },
+            {
+                "text": "Isolated yield after column chromatography. Reactions were run on a 1 mmol scale. b Yield determined after 6 h. c On a 10 mmol scale, a similar yield of 70% was obtained. d Yield determined after 20 h. e Yield determined by 1H NMR; reaction on 0.25 mmol scale. f Yield determined after 12 h.",
+                "labels": [
+                    [
+                        "FORMULA",
+                        [
+                            224,
+                            226
+                        ]
+                    ]
+                ]
+            },
+            {
+                "text": "of aldehydes proved suitable. First, the hydroxymethylation of benzaldehyde provided 70% of the desired product, on a 1 mmol as well as on a 10 mmol scale (entry 1). However, generally, 1H NMR analysis of the crude reaction mixture indicates a signi\ufb01cantly higher yield. Some of the product might be lost upon column chromatography. This notion was validated by a simple control experiment: reduction of the crude reaction product with NaBH4 resulted in the formation of the corresponding diol product, which could be isolated in an improved yield of 79%. Several para-substituted benzaldehyde derivatives were smoothly hydroxymethylated in good yields, with electron-poor aldehydes leading to higher yields than electron-rich ones (entries 2\u20136). Although o-chloro benzaldehyde reacts well (entry 8), ortho-substitution results in reduced yields in some cases (entries 9 and 10). This kind of deterioration is often observed in NHC-catalyzed umpolung chemistry due to the increased steric shielding of the aldehyde moiety of these substrates. Several halide-containing hydroxymethyl ketones can readily be formed (entries 2, 3, 7 and 8), allowing further functionalization by standard crosscoupling methodology. The use of o-propargyloxy-benzaldehyde 574.",
+                "labels": [
+                    [
+                        "FAMILY",
+                        [
+                            3,
+                            12
+                        ]
+                    ],
+                    [
+                        "SYSTEMATIC",
+                        [
+                            63,
+                            75
+                        ]
+                    ],
+                    [
+                        "FORMULA",
+                        [
+                            186,
+                            188
+                        ]
+                    ],
+                    [
+                        "FORMULA",
+                        [
+                            436,
+                            441
+                        ]
+                    ],
+                    [
+                        "SYSTEMATIC",
+                        [
+                            489,
+                            493
+                        ]
+                    ],
+                    [
+                        "FAMILY",
+                        [
+                            564,
+                            593
+                        ]
+                    ],
+                    [
+                        "FAMILY",
+                        [
+                            673,
+                            682
+                        ]
+                    ],
+                    [
+                        "SYSTEMATIC",
+                        [
+                            756,
+                            777
+                        ]
+                    ],
+                    [
+                        "FORMULA",
+                        [
+                            928,
+                            931
+                        ]
+                    ],
+                    [
+                        "SYSTEMATIC",
+                        [
+                            1006,
+                            1014
+                        ]
+                    ],
+                    [
+                        "FAMILY",
+                        [
+                            1051,
+                            1057
+                        ]
+                    ],
+                    [
+                        "FAMILY",
+                        [
+                            1069,
+                            1090
+                        ]
+                    ],
+                    [
+                        "SYSTEMATIC",
+                        [
+                            1223,
+                            1250
+                        ]
+                    ]
+                ]
+            },
+            {
+                "text": "Chem. Commun. 2011, 47, 573\u2013575.",
+                "labels": []
+            },
+            {
+                "text": "(entry 10) also represents an interesting competition experiment, since this substrate is known to undergo an NHC-catalyzed hydroacylation of the alkyne moiety. Under standard conditions, however, only the desired hydroxymethylation product was observed. Moreover, the smooth hydroxymethylation of 2-furylcarbaldehyde and the mono-hydroxymethylation/cyclization of benzene-1,2-dicarbaldehyde are remarkable (entries 11 and 12). The benzopyranone, formed in the latter reaction in 64% yield, is di\ufb03cult to obtain with alternative methods. In addition, non-aromatic aldehydes can also be hydroxymethylated (entries 13 and 14). A straightforward mechanistic scenario is shown in Scheme 1. The sequence involves the nucleophilic attack of the NHC onto the aldehyde group (step 1), proton transfer giving the Breslow intermediates A or B (step 2), and \ufb01nally the addition to an electrophilic aldehyde group, followed by proton transfer and elimination of the NHC catalyst (step 3). Under the optimized reaction conditions and utilizing thiazolium salt 6 as the NHC precursor, 7 and 9 are formed, with 7 being the predominant product. In addition, small amounts of 8 could be found, whereas 10 was not detectable at all. Considering the high electrophilicity and steric accessibility of CH2O, it is reasonable that the Breslow intermediates A and B preferentially attack formaldehyde, resulting in the observed product distribution. In order to shed some light on the mechanism, the following experiments were run. First, the reversibility of the formation of benzoin 8 under hydroxymethylation conditions was demonstrated by employing 8 (R = Ph) as a substrate, resulting in the formation of 27% of the corresponding product 7.13 Second, on the contrary, hydroxymethylation product 7 (R = Ph) was found to be stable under reaction conditions. Finally, a simple competition experiment was insightful (Scheme 2). Treatment of an electron-rich and an electron-poor benzaldehyde derivative in the same \ufb02ask under standard conditions strikingly showed the superior reactivity of more electrophilic aldehydes, resulting in the rapid formation of hydroxymethyl ketone 7b. 7a and dihydroxyacetone (9) are formed at approximately the same rate but signi\ufb01cantly slower than 7b. This seems to indicate that the addition of the Breslow intermediate to formaldehyde is not the rate-determining step of this transformation. Finally, it should be noted that a low equilibrium concentration of free CH2O might also play a role for the observed product distribution.",
+                "labels": [
+                    [
+                        "ABBREVIATION",
+                        [
+                            110,
+                            113
+                        ]
+                    ],
+                    [
+                        "FAMILY",
+                        [
+                            146,
+                            152
+                        ]
+                    ],
+                    [
+                        "SYSTEMATIC",
+                        [
+                            298,
+                            317
+                        ]
+                    ],
+                    [
+                        "SYSTEMATIC",
+                        [
+                            365,
+                            391
+                        ]
+                    ],
+                    [
+                        "SYSTEMATIC",
+                        [
+                            432,
+                            445
+                        ]
+                    ],
+                    [
+                        "FAMILY",
+                        [
+                            564,
+                            573
+                        ]
+                    ],
+                    [
+                        "ABBREVIATION",
+                        [
+                            739,
+                            742
+                        ]
+                    ],
+                    [
+                        "SYSTEMATIC",
+                        [
+                            752,
+                            760
+                        ]
+                    ],
+                    [
+                        "SYSTEMATIC",
+                        [
+                            887,
+                            895
+                        ]
+                    ],
+                    [
+                        "ABBREVIATION",
+                        [
+                            954,
+                            957
+                        ]
+                    ],
+                    [
+                        "SYSTEMATIC",
+                        [
+                            1031,
+                            1041
+                        ]
+                    ],
+                    [
+                        "ABBREVIATION",
+                        [
+                            1056,
+                            1059
+                        ]
+                    ],
+                    [
+                        "FORMULA",
+                        [
+                            1281,
+                            1285
+                        ]
+                    ],
+                    [
+                        "SYSTEMATIC",
+                        [
+                            1365,
+                            1377
+                        ]
+                    ],
+                    [
+                        "FORMULA",
+                        [
+                            1637,
+                            1639
+                        ]
+                    ],
+                    [
+                        "FORMULA",
+                        [
+                            1784,
+                            1786
+                        ]
+                    ],
+                    [
+                        "SYSTEMATIC",
+                        [
+                            1957,
+                            1969
+                        ]
+                    ],
+                    [
+                        "FAMILY",
+                        [
+                            2088,
+                            2097
+                        ]
+                    ],
+                    [
+                        "SYSTEMATIC",
+                        [
+                            2135,
+                            2155
+                        ]
+                    ],
+                    [
+                        "SYSTEMATIC",
+                        [
+                            2167,
+                            2183
+                        ]
+                    ]
+                ]
+            },
+            {
+                "text": "Scheme 1 Plausible mechanistic pathways.",
+                "labels": []
+            },
+            {
+                "text": "This journal is c The Royal Society of Chemistry 2011.",
+                "labels": []
+            }
+        ],
+        "page": 2
+    }
+]
