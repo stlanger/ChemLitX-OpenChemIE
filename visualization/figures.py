@@ -22,10 +22,19 @@ class Figure:
         y1 = max(0, min(H - 1, y1))
         y2 = max(0, min(H, y2))
         return x1, y1, max(1, x2 - x1), max(1, y2 - y1)
-    
+
+
+    def _draw_bbox(self, ax, bbox, W, H, linewidth, color):
+        x, y, w, h = self._bbox_norm_to_xywh_px(bbox, W, H) 
+        rect = Rectangle((x, y), w, h, fill=False, linewidth=linewidth, color=color)
+        ax.add_patch(rect)
+        return (x, y, w, h)
+
+
     def show_full_figure(
         self,
         item,
+        corefs=None,
         show_labels=True,
         label_field="smiles",
         max_labels=50,
@@ -46,36 +55,76 @@ class Figure:
         ax.axis("off")
     
         mols = item.get("molecules", [])
-        for i, m in enumerate(mols):
-            bbox = m.get("bbox")
-            if bbox is None:
-                continue
-            x, y, w, h = self._bbox_norm_to_xywh_px(bbox, W, H)
-            rect = Rectangle((x, y), w, h, fill=False, linewidth=linewidth, color='blue')
-            ax.add_patch(rect)
+        if corefs:
+            for c in corefs["corefs"]:
+                mol = None
+                idt = None
+                (x, y, w, h) = (None, None, None, None)
+                for i in c:
+                    obj = corefs["bboxes"][i]
+                    if obj["category"] == "[Mol]":
+                        mol = obj
+                    elif obj["category"] == "[Idt]":
+                        idt = obj
     
-            if show_labels and i < max_labels:
-                label = m.get(label_field, "")
-                score = m.get("score", None)
-                # short label to avoid clutter
-                if isinstance(label, str) and len(label) > 28:
-                    label = label[:25] + "…"
-                txt = f"{i}"
-                if label:
-                    txt += f": {label}"
-                if score is not None:
-                    txt += f" (s={score})"
-                ax.text(
-                    x,
-                    max(0, y - 5),
-                    txt,
-                    fontsize=8,
-                    bbox=dict(facecolor="white", alpha=0.7, edgecolor="none", pad=1.5),
-                    va="bottom",
-                    ha="left",
-                )
+                    if mol:
+                        bbox = mol.get("bbox")
+                        if bbox is None:
+                            continue
+                        (x, y, w, h) = self._draw_bbox(ax, bbox, W, H, linewidth, "red")
     
-        plt.show()
+                    if idt:
+                        bbox = idt.get("bbox")
+                        if bbox is None:
+                            continue
+                        self._draw_bbox(ax, bbox, W, H, linewidth, "pink")
+                
+                if show_labels and i < max_labels:
+                    label = mol.get(label_field, "")                    
+                    # short label to avoid clutter
+                    if isinstance(label, str) and len(label) > 28:
+                        label = label[:25] + "…"                    
+                    txt = f"{' '.join(idt['text'])}"
+                    if label:
+                        txt += f" --> {label}"                    
+                    ax.text(
+                        x,
+                        max(0, y - 5),
+                        txt,
+                        fontsize=8,
+                        bbox=dict(facecolor="white", alpha=0.7, edgecolor="none", pad=1.5),
+                        va="bottom",
+                        ha="left",
+                    ) 
+        else:
+            for i, m in enumerate(mols):
+                bbox = m.get("bbox")
+                if bbox is None:
+                    continue
+                x, y, w, h = self._bbox_norm_to_xywh_px(bbox, W, H)
+                rect = Rectangle((x, y), w, h, fill=False, linewidth=linewidth, color='blue')
+                ax.add_patch(rect)
+        
+                if show_labels and i < max_labels:
+                    label = m.get(label_field, "")                    
+                    # short label to avoid clutter
+                    if isinstance(label, str) and len(label) > 28:
+                        label = label[:25] + "…"
+                    txt = ""
+                    if label:
+                        txt += label                    
+                    ax.text(
+                        x,
+                        max(0, y - 5),
+                        txt,
+                        fontsize=8,
+                        bbox=dict(facecolor="white", alpha=0.7, edgecolor="none", pad=1.5),
+                        va="bottom",
+                        ha="left",
+                    )
+
+        plt.show()     
+
     
     def show_molecule_gallery(self, data, page_index=0, ncols=4, max_items=24, figsize_per_cell=(3.2, 3.2),
         annotate=True,
