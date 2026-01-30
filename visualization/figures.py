@@ -42,7 +42,7 @@ class Figure:
         linewidth=2,
     ):
         """
-        Visualize page image with molecule bounding boxes overlaid.
+        Visualize image with molecule and coreference bounding boxes overlaid.
         """        
         img = item["image"]
         if img.dtype != np.uint8:
@@ -71,13 +71,13 @@ class Figure:
                         bbox = mol.get("bbox")
                         if bbox is None:
                             continue
-                        (x, y, w, h) = self._draw_bbox(ax, bbox, W, H, linewidth, "red")
+                        (x, y, w, h) = self._draw_bbox(ax, bbox, W, H, linewidth, "C0")
     
                     if idt:
                         bbox = idt.get("bbox")
                         if bbox is None:
                             continue
-                        self._draw_bbox(ax, bbox, W, H, linewidth, "pink")
+                        self._draw_bbox(ax, bbox, W, H, linewidth, "C1")
                 
                 if show_labels and i < max_labels:
                     label = mol.get(label_field, "")                    
@@ -101,9 +101,7 @@ class Figure:
                 bbox = m.get("bbox")
                 if bbox is None:
                     continue
-                x, y, w, h = self._bbox_norm_to_xywh_px(bbox, W, H)
-                rect = Rectangle((x, y), w, h, fill=False, linewidth=linewidth, color='blue')
-                ax.add_patch(rect)
+                (x, y, w, h) = self._draw_bbox(ax, bbox, W, H, linewidth, "C2")                                
         
                 if show_labels and i < max_labels:
                     label = m.get(label_field, "")                    
@@ -122,8 +120,63 @@ class Figure:
                         va="bottom",
                         ha="left",
                     )
+        plt.show()   
 
-        plt.show()     
+
+    def show_full_figure_reactions(self, data, reaction_idx=0, show_labels=True, linewidth=2):
+        """
+        Visualize image with reaction bounding boxes overlaid.
+        """
+        img = data["figure"]  # PIL.Image.Image
+        W, H = img.size
+    
+        rxn = data["reactions"][reaction_idx]
+    
+        # buckets: name -> list of (bbox, label)
+        items = []
+    
+        def add_items(key, label_fn):
+            for obj in rxn.get(key, []) or []:
+                bbox = obj.get("bbox", None)
+                if bbox is None:
+                    continue
+                items.append((key, bbox, label_fn(obj)))
+    
+        add_items("reactants",  lambda o: f"{o.get('category','')} {o.get('smiles','')[:40]}")
+        add_items("products",   lambda o: f"{o.get('category','')} {o.get('smiles','')[:40]}")
+        add_items("conditions", lambda o: f"{o.get('category','')} {(' '.join(o.get('text',[])) if isinstance(o.get('text'),list) else o.get('text',''))[:40]}")
+                    
+        colors = {
+            "reactants": "C0",
+            "products": "C1",
+            "conditions": "C2",
+        }
+    
+        fig, ax = plt.subplots(figsize=(12, 6))
+        ax.imshow(img)
+        ax.set_axis_off()
+    
+        for kind, bbox, label in items:
+            # x, y, w, h = self._bbox_norm_to_xywh_px(bbox, W, H)
+            (x, y, w, h) = self._draw_bbox(ax, bbox, W, H, linewidth, colors.get(kind, {"edgecolor": "C3"}))
+            # rect = Rectangle(
+            #     (x, y), w, h,
+            #     fill=False,
+            #     linewidth=linewidth,
+            #     )
+            # )
+            # ax.add_patch(rect)
+    
+            if show_labels:
+                ax.text(
+                    x, max(0, y - 4),
+                    f"{kind}: {label}",
+                    fontsize=8,
+                    va="bottom",
+                    bbox=dict(facecolor="white", alpha=0.6, edgecolor="none", pad=1),
+                )
+    
+        plt.show()
 
     
     def show_molecule_gallery(self, data, page_index=0, ncols=4, max_items=24, figsize_per_cell=(3.2, 3.2),
