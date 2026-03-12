@@ -18,6 +18,7 @@ pip install "transformers==4.30.2" "accelerate<0.24"  # example pin set
 
 pip install ipywidgets ipykernel
 python -m ipykernel install --user --name "openchemie" --display-name "Python (openchemie)"
+pip instsll flask_cors flask
 
 
 

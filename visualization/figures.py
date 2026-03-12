@@ -30,7 +30,7 @@ class Figure:
         ax.add_patch(rect)
         return (x, y, w, h)
 
-
+    
     def show_full_figure(
         self,
         item,
@@ -120,7 +120,7 @@ class Figure:
                         va="bottom",
                         ha="left",
                     )
-        plt.show()   
+        plt.show()  
 
 
     def show_full_figure_reactions(self, data, reaction_idx=0, show_labels=True, linewidth=2):
