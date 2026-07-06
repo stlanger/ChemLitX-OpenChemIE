@@ -207,6 +207,7 @@ class TableExtractor(object):
                     tagged = False
                     for key in self.tagging.keys():
                         for word in self.tagging[key]:
+                            print("Col:", col)
                             if word in col['text']:
                                 tag = key
                                 tagged = True
@@ -217,8 +218,7 @@ class TableExtractor(object):
             
             return ret
             
-    def get_title_and_footnotes(self, tb_coords):
-    
+    def get_title_and_footnotes(self, tb_coords):    
         for page_layout in pdfminer.high_level.extract_pages(self.pdf_file, page_numbers=[self.page]):
             title = (0, 0, 0, 0, '')
             footnote = (0, 0, 0, 0, '')
