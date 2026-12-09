@@ -6,7 +6,6 @@ class Figure:
     def __init__(self):
         pass
 
-
     def _bbox_norm_to_xywh_px(self, bbox, W, H):
         """
         bbox is (x1, y1, x2, y2) in normalized [0..1] coordinates.
@@ -281,6 +280,158 @@ class Figure:
     #     ax.axis("off")        
         
     #     plt.show()
+
+
+    def show_pdf_reaction(
+        self,
+        visual_results,
+        pdf_path,
+        reaction_idx=0,
+        zoom=2,
+        show_labels=True,
+        linewidth=2
+    ):
+        """
+        Visualize an extracted reaction on its original PDF page.
+    
+        Expects the output of extract_visual_reactions().
+    
+        Bounding boxes use PDF coordinates:
+        - x, y: bottom-left origin
+        - width, height: PDF points
+        """
+    
+        import fitz
+        import numpy as np
+        import matplotlib.pyplot as plt
+        from matplotlib.patches import Rectangle
+    
+        reactions = visual_results["reactions"]
+        reaction = reactions[reaction_idx]
+    
+        # Build molecule lookup
+        molecules = {
+            mol["id"]: mol
+            for mol in visual_results["molecules"]
+        }
+    
+        # Determine the PDF page
+        evidence = next(
+            (e for e in reaction["evidence"] if e["type"] == "figure"),
+            None,
+        )
+        if evidence is None:
+            raise ValueError("This reaction has no figure evidence to display")
+    
+        page_number = evidence["page"]
+    
+        colors = {
+            "reactant": "C0",
+            "product": "C1",
+            "condition": "C2"
+        }
+    
+        with fitz.open(pdf_path) as doc:
+            page = doc[page_number - 1]
+    
+            pix = page.get_pixmap(
+                matrix=fitz.Matrix(zoom, zoom),
+                alpha=False
+            )
+    
+            img = np.frombuffer(
+                pix.samples, dtype=np.uint8
+            ).reshape(pix.height, pix.width, pix.n)
+    
+            page_height = page.rect.height
+    
+        fig, ax = plt.subplots(figsize=(12, 14))
+        ax.imshow(img)
+        ax.axis("off")
+    
+        def draw_box(obj, color, label=None):
+            obj = obj.get("bbox", obj)
+            x = obj["x"]
+            y = obj["y"]
+            w = obj["width"]
+            h = obj["height"]
+    
+            # PDF bottom-left -> image top-left
+            px = x * zoom
+            py = (page_height - y - h) * zoom
+    
+            pw = w * zoom
+            ph = h * zoom
+    
+            rect = Rectangle(
+                (px, py),
+                pw,
+                ph,
+                fill=False,
+                linewidth=linewidth,
+                edgecolor=color
+            )
+    
+            ax.add_patch(rect)
+    
+            if show_labels and label:
+                ax.text(
+                    px,
+                    max(0, py - 5),
+                    label[:65],
+                    fontsize=8,
+                    color=color,
+                    va="bottom",
+                    bbox=dict(
+                        facecolor="white",
+                        alpha=0.85,
+                        edgecolor="none",
+                        pad=1.5
+                    )
+                )
+    
+        # Draw reactants and products
+        for participant in reaction["participants"]:
+            role = participant["role"]
+            color = colors.get(role, "C3")
+    
+            for molecule_id in participant.get("moleculeIds", []):
+                mol = molecules.get(molecule_id)
+    
+                if mol is None:
+                    continue
+    
+                label = f"{role}: {mol.get('smiles', '')}"
+    
+                draw_box(mol, color, label)
+    
+        # Draw reaction conditions
+        for condition in reaction.get("conditions", []):
+            if not all(
+                k in condition
+                for k in ("x", "y", "width", "height")
+            ) and condition.get("bbox") is None:
+                continue
+    
+            text = condition.get("text", "")
+    
+            if isinstance(text, list):
+                text = " ".join(text)
+    
+            draw_box(
+                condition,
+                colors["condition"],
+                f"condition: {text}"
+            )
+    
+        ax.set_title(
+            f"Reaction {reaction_idx} | "
+            f"PDF page {page_number}\n"
+            f"{reaction['id']}"
+        )
+    
+        plt.tight_layout()
+        plt.show()
 
 
     

@@ -202,19 +202,26 @@ class TableExtractor(object):
             if ret["rows"] and len(ret["rows"][0]) != len(ret["columns"]):
                 ret["columns"] = ret["rows"][0]
                 ret["rows"] = ret["rows"][1:]
-                for col in ret['columns']:
-                    tag = 'unknown'
+            
+                for i, col in enumerate(ret["columns"]):
+                    # Convert strings into dictionaries --> else we will have errors with some pdf documents
+                    if isinstance(col, str):
+                        col = {"text": col}
+                        ret["columns"][i] = col
+            
+                    tag = "unknown"
                     tagged = False
+            
                     for key in self.tagging.keys():
                         for word in self.tagging[key]:
-                            print("Col:", col)
-                            if word in col['text']:
+                            if isinstance(col.get("text"), str) and word in col["text"]:
                                 tag = key
                                 tagged = True
                                 break
                         if tagged:
                             break
-                    col['tag'] = tag
+            
+                    col["tag"] = tag
             
             return ret
             
